@@ -31,6 +31,7 @@ https://feodotracker.abuse.ch/downloads/ipblocklist.txt
 https://iplists.firehol.org/files/nixspam.ipset
 https://sslbl.abuse.ch/blacklist/sslipblacklist.txt
 https://pgl.yoyo.org/adservers/iplist.php?ipformat=plain&showintro=0&mimetype=plaintext
+https://vetter.sh/lists/vetter-all-7d.v4.txt
 HERE
 }
 
